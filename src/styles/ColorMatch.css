@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  background: linear-gradient(135deg, #1a1a2e, #16213e);
+  color: #fff;
+}
+
+.gameContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  min-height: 100vh;
+  justify-content: center;
+}
+
+.topBarWrapper {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+.stats {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.gameTitle {
+  font-size: 2.5rem;
+  color: #00f5d4;
+  text-shadow: 0 0 10px #00f5d4;
+}
+
+.scoreDisplay {
+  font-weight: bold;
+  color: #fca311;
+}
+
+.colorWrapper {
+  margin-bottom: 2rem;
+}
+
+.buttonWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+}
+
+button {
+  background-color: #0f3460;
+  border: none;
+  padding: 1rem;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+}
+
+button:hover {
+  background-color: #53354a;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #00f5d4;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+.colorBox {
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px #00f5d4;
+}
+
+.gameReset {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.gameoverText {
+  font-size: 2.5rem;
+  color: #ff4d6d;
+  text-shadow: 0 0 15px #ff4d6d;
+}
+
+button:focus {
+  outline: none;
+}
